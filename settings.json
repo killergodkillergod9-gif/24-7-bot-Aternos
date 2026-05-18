@@ -31,9 +31,9 @@
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "I'm a regular player",
-        "Nice to meet you!",
-        "I would lioke to stay here ;) "
+        "",
+        "",
+        " ;) "
       ]
     },
     "chat-log": true,
