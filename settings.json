@@ -1,14 +1,14 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "Pro_Smp_BOT",
+    "username": "Hify_0",
     "password": "",
-    "type": "offline"
+    "type": "online"
   },
   "server": {
-    "ip": "Pro_Smp_00.aternos.me",
-    "port": 64826,
-    "version": "1.21.11",
+    "ip": "play.donutsmp.net",
+    "port": 19132,
+    "version": "1.26.3",
     "try-creative": false
   },
   "position": {
@@ -20,7 +20,7 @@
   "utils": {
     "auto-auth": {
       "enabled": true,
-      "password": "BOTPROSMP"
+      "password": ""
     },
     "anti-afk": {
       "enabled": true,
@@ -29,11 +29,11 @@
     "chat-messages": {
       "enabled": true,
       "repeat": true,
-      "repeat-delay": 120,
+      "repeat-delay": 200,
       "messages": [
         "",
         "",
-        " ;) "
+        " /tpaccept .Godgaming_yt459 "
       ]
     },
     "chat-log": true,
@@ -82,6 +82,6 @@
     }
   },
   "chat": {
-    "respond": true
+    "respond": false
   }
 }
